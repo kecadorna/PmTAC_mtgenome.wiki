@@ -1,7 +1,7 @@
 Welcome to the PmTAC_mtgenome wiki!
 
 
-![mtgenome_assembly](https://user-images.githubusercontent.com/62411774/201585949-c478ea00-a9e8-44a7-babb-98d38874965b.png)
+![mtgenome_assembly](https://user-images.githubusercontent.com/62411774/201586388-78a769c8-fdac-450c-9091-3a9fc6467857.png)
 
 A schematic diagram of the mtgenome assembly from Oxford Nanopore sequence data. 
 
